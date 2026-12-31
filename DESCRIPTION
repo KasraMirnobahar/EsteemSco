@@ -1,0 +1,13 @@
+Package: EsteemSco
+Title: A Package for Cleaning EHR of NHS Scotland & SafeHaven
+Version: 0.0.0.9000
+Authors@R: c(
+    person("Kasra", "Mirnobahar", , "Kasranobahar@gmail.com", role = c("aut", "cre")), comment = c(ORCID = "0009-0001-2363-6381")),
+    person("Samuel", "Leighton", , "sleighto@ed.ac.uk", role = c("aut")), comment = c(ORCID = "0000-0002-3999-4204")))
+Description: This package is made to help researchers that use EHR from NHS Scotland of SafeHaven, such as prescribing data, hospital, laboratory data eeasier and in a conistent wat.
+ Includes tools to clean drug names, group medications by BNF code, estimate daily doses, and calculate medication-based scores such as anticholinergic burden from a user-supplied list.
+ The package is only compatible with SafeHaven NHS EHR for now.
+License: MIT + file LICENSE
+Config/roxygen2/version: 8.1.2
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
